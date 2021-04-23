@@ -5,7 +5,7 @@ import 'constants.dart';
 ThemeData theme() {
   return ThemeData(
     scaffoldBackgroundColor: Colors.white,
-    fontFamily: 'Poppins', // chua add font
+    fontFamily: 'Poppins',
     textTheme: textTheme(),
     appBarTheme: appBarTheme(), // appbar test
   );
