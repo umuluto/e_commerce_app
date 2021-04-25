@@ -28,3 +28,13 @@ double getProportionateScreenWidth(double inputWidth) {
   // 375 is the layout width that designer use
   return (inputWidth / 375.0) * screenWidth;
 }
+
+double getPercentWithHeight(double percentHeight) {
+  double screenHeight = SizeConfig.screenHeight;
+  return (percentHeight / 100) * screenHeight;
+}
+
+double getPercentWithWidth(double percentWidth) {
+  double screenWidth = SizeConfig.screenWidth;
+  return (percentWidth / 100) * screenWidth;
+}

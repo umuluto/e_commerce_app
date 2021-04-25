@@ -3,6 +3,7 @@ import 'package:e_commerce_app/size_config.dart';
 
 import 'package:e_commerce_app/constants.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import '../sign_in/sign_in_screen.dart';
 
 class SplashScreen extends StatelessWidget {
   static String routeName = "/splash";
@@ -59,7 +60,11 @@ class SplashScreen extends StatelessWidget {
               SizedBox(
                 height: 30,
               ),
-              TextButton(onPressed: () {}, child: Text("Sign in")),
+              TextButton(
+                  onPressed: () {
+                    Navigator.pushNamed(context, SignInScreen.routeName);
+                  },
+                  child: Text("Sign in")),
             ],
           ),
         ),
