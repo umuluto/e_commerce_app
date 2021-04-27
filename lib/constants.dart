@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 const kPrimaryColor = Color(0xFF2291FF);
+const kPrimaryLightColor = Color(0xFFF1E6FF);
 const kSecondaryColor = Color(0xFFDADDE1);
 const kTextColor = Color(0xFF0E3746);
 
