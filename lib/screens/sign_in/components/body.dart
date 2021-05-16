@@ -32,7 +32,7 @@ class Body extends StatelessWidget {
               padding:
                   EdgeInsets.symmetric(horizontal: getPercentWithWidth(10)),
               child: SvgPicture.asset(
-                "images/signin.svg",
+                "assets/images/signin.svg",
                 height: getPercentWithHeight(30),
               ),
             ),
@@ -61,100 +61,3 @@ class Body extends StatelessWidget {
     );
   }
 }
-
-// class Body extends StatelessWidget {
-//   @override
-//   Widget build(BuildContext context) {
-//     return Background(
-//       child: SafeArea(
-//         child: SingleChildScrollView(
-//           child: Container(
-//             height: double.infinity,
-//             child: SizedBox(
-//               width: double.infinity,
-//               child: Padding(
-//                 padding: EdgeInsets.symmetric(horizontal: 20),
-//                 child: SingleChildScrollView(
-//                   child: Column(
-//                     mainAxisAlignment: MainAxisAlignment.center,
-//                     children: [
-//                       SizedBox(height: getPercentWithHeight(20)),
-//                       Text(
-//                         "Humi Shop",
-//                         style: TextStyle(
-//                           color: Colors.white,
-//                           fontSize: 50,
-//                           fontWeight: FontWeight.w700,
-//                         ),
-//                       ),
-//                       SizedBox(
-//                         height: 30,
-//                       ),
-//                       Text(
-//                         "Sign In",
-//                         style: TextStyle(
-//                           color: Colors.white,
-//                           fontSize: 30,
-//                           fontWeight: FontWeight.w500,
-//                         ),
-//                       ),
-//                       SizedBox(
-//                         height: 30,
-//                       ),
-//                       SignForm(),
-//                       SizedBox(
-//                         height: 60,
-//                       ),
-//                       Container(
-//                         child: ElevatedButton(
-//                           style: ButtonStyle(
-//                               backgroundColor: MaterialStateProperty.all<Color>(
-//                                   Colors.white)),
-//                           onPressed: () {},
-//                           child: Text(
-//                             "Sign In",
-//                             style: TextStyle(
-//                                 color: Theme.of(context).primaryColor),
-//                           ),
-//                         ),
-//                         width: getPercentWithWidth(80),
-//                         height: 50,
-//                         decoration: BoxDecoration(
-//                           color: Theme.of(context).primaryColor,
-//                           boxShadow: [
-//                             BoxShadow(
-//                               color: Colors.grey.withOpacity(0.5),
-//                             ),
-//                           ],
-//                         ),
-//                       ),
-//                       SizedBox(height: 80),
-//                       RichText(
-//                         text: TextSpan(
-//                           text: "Don't have an account? ",
-//                           children: [
-//                             TextSpan(
-//                               text: "Sign Up",
-//                               style: TextStyle(
-//                                   fontWeight: FontWeight.bold,
-//                                   decoration: TextDecoration.underline),
-//                               recognizer: TapGestureRecognizer()
-//                                 ..onTap = () {
-//                                   Navigator.pushNamed(
-//                                       context, SignUpScreen.routeName);
-//                                 },
-//                             ),
-//                           ],
-//                         ),
-//                       ),
-//                     ],
-//                   ),
-//                 ),
-//               ),
-//             ),
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }

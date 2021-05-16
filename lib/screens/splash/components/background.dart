@@ -20,7 +20,7 @@ class Background extends StatelessWidget {
             top: 0,
             left: 0,
             child: Image.asset(
-              "images/main_top.png",
+              "assets/images/main_top.png",
               width: getPercentWithWidth(30),
             ),
           ),
@@ -28,7 +28,7 @@ class Background extends StatelessWidget {
             bottom: 0,
             left: 0,
             child: Image.asset(
-              "images/main_bottom.png",
+              "assets/images/main_bottom.png",
               width: getPercentWithWidth(20),
             ),
           ),

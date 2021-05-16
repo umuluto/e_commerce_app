@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "605279121436",
+    "project_id": "mobile-e-cormerce",
+    "storage_bucket": "mobile-e-cormerce.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605279121436:android:7b9ef40e8ceda2e4e76fd9",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605279121436-giqt4l85rehbm0ehpg7mt6d9an98529e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFuVCU3dQahbTSF7Du3pHOhDWj69os2yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605279121436-giqt4l85rehbm0ehpg7mt6d9an98529e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

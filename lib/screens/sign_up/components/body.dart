@@ -31,7 +31,7 @@ class Body extends StatelessWidget {
               padding:
                   EdgeInsets.symmetric(horizontal: getPercentWithWidth(10)),
               child: SvgPicture.asset(
-                "images/signup.svg",
+                "assets/images/signup.svg",
                 height: getPercentWithHeight(30),
               ),
             ),
