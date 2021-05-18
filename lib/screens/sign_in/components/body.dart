@@ -1,15 +1,17 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import '../../../size_config.dart';
 
 import 'sign_form.dart';
-import '../../../size_config.dart';
-import '../../sign_up/sign_up_screen.dart';
 import 'background.dart';
 import 'package:e_commerce_app/components/rounded_input_field.dart';
 import 'package:e_commerce_app/components/rounded_password_field.dart';
 import 'package:e_commerce_app/components/rounded_button.dart';
 import 'package:e_commerce_app/components/already_have_an_account_acheck.dart';
+
+import '../../sign_up/sign_up_screen.dart';
+import '../../home/home_screen.dart';
 
 class Body extends StatelessWidget {
   const Body({
@@ -47,7 +49,9 @@ class Body extends StatelessWidget {
             ),
             RoundedButton(
               text: "LOGIN",
-              press: () {},
+              press: () {
+                Navigator.pushNamed(context, HomeScreen.routeName);
+              },
             ),
             SizedBox(height: getPercentWithHeight(3)),
             AlreadyHaveAnAccountCheck(
