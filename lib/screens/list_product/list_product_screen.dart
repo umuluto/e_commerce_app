@@ -10,7 +10,7 @@ class ListProductScreen extends StatelessWidget {
     return DefaultTabController(
       length: 4,
       child: Scaffold(
-        body: Body(),
+        body: SingleChildScrollView(child: Body()),
       ),
     );
   }

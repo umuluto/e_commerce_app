@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:e_commerce_app/routes.dart';
 import 'package:e_commerce_app/screens/splash/splash_screen.dart';
 // import 'package:e_commerce_app/screens/home/home_screen.dart';
-import 'package:e_commerce_app/screens/list_product/list_product_screen.dart';
+import 'package:e_commerce_app/screens/product_detail/product_detail_screen.dart';
 
 // import 'package:firebase_core/firebase_core.dart'; // new
 // import 'package:firebase_auth/firebase_auth.dart';
@@ -22,7 +22,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: "Huhumi",
       theme: theme(),
-      initialRoute: ListProductScreen.routeName,
+      initialRoute: ProductDetailScreen.routeName,
       routes: routes,
     );
   }
